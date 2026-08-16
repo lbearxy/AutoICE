@@ -1,0 +1,9 @@
+llm:
+  model: "your-model"
+  api_base: "your-api-base-url"
+  api_key: "your-api-key"
+  temperature: 1
+  max_tokens: 8192
+
+global:
+  retries: 5
